@@ -1,6 +1,6 @@
 # MAN$I VERMA 🦀
 
-> **Full Stack Software Developer & Rust Systems Engineer**  
+> **Full Stack Software Developer & Rust Developer**
 > *"I love rust I write rust Rust is lust ."*
 
 [![GitHub](https://img.shields.io/badge/GitHub-mansiverma897993-00F801?style=flat-square&logo=github&logoColor=black)](https://github.com/mansiverma897993)
@@ -8,20 +8,24 @@
 [![X / Twitter](https://img.shields.io/badge/Twitter-@MansiVe61115132-00F801?style=flat-square&logo=x&logoColor=black)](https://x.com/MansiVe61115132)
 [![LeetCode](https://img.shields.io/badge/LeetCode-mansiverma897-orange?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/mansiverma897/)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/missmv897_66227)
-[![Resume](https://img.shields.io/badge/Resume-Google_Drive-white?style=flat-square&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1CQHXZRh1yWA2Enri5Meutn20cpaJH83O/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-Google_Drive-white?style=flat-square&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1ZrsKLn34pM6PO7G3JRMQwKVONY6aYQYQ/view?usp=drive_link)
 
 ---
+
+## Run locally
+
+From this repository folder, run `py -m http.server 3000 --bind 127.0.0.1` on Windows and open [http://127.0.0.1:3000](http://127.0.0.1:3000). You can also double-click `serve.bat`. The site is static and needs no build or package install.
 
 ## ⚡ About Me
 
 I'm a Systems and Full-Stack Software Developer specializing in **Rust**, distributed backends, and **Solana on-chain engineering**. 
 
-- 🚀 **Founder of EBM** (Tech content creator • 1.16k+ subscribers).
+- 🚀 **Founder and tech content creator at EBM** (1.56K subscribers).
 - 🏆 **2x Hackathon Winner** across national and global competitions.
-- 🌐 **Official Open Source Contributor** with **60+ merged pull requests** across tier-1 production codebases including **Qualcomm GenieX** (16+ PRs merged), **Juspay** (TypeScript), **Microsoft PowerToys**, **Floci** (Java), **BOA** (ECMAScript engine), **rust-lang/libc**, **Bevy Engine**, and **CyberChef**.
+- 🌐 **Open-source developer** with **80+ merged pull requests**, including **20 Qualcomm merges**, **8+ Juspay merges**, and work with **NVIDIA TensorRT**, **Microsoft PowerToys**, Bevy, Rust, and other projects.
 - ⛓️ **Solana Blockchain Lead** at CoE AI Skill Lab KIET, directing smart contract architectures, security audits, and hands-on developer workshops.
 - 🎓 **Aspire Institute Alumni** (Harvard University Affiliated Global Leadership Program).
-- ☁️ **AWS Certified Solutions Architect – Associate** (Amazon Web Services).
+- ☁️ **3× AWS Certified**, with two Associate credentials.
 
 ---
 
@@ -50,18 +54,21 @@ I'm a Systems and Full-Stack Software Developer specializing in **Rust**, distri
 
 | Project | Stack | Description | Links |
 | :--- | :--- | :--- | :--- |
-| **Atlas** | `Rust` `Axum` `Redpanda` | Event-sourced, double-entry ledger and payments backend with CQRS and sagas. 122 tests pass with randomized property tests. | [GitHub](https://github.com/mansiverma897993/Atlas) |
+| **Express By Mansi** | `YouTube` `Podcast` | Creator website with videos and podcast episodes about technology and open source. | [Website](https://ebm-tech.vercel.app/) · [YouTube](https://www.youtube.com/@expressbymansi) |
+| **ReRu** | `Rust` `RESP2` | Experimental Redis-compatible cache and data server with persistence, replication, streams, and pub/sub. | [GitHub](https://github.com/mansiverma897993/ReRu) · [Contribute](https://github.com/mansiverma897993/ReRu/blob/main/CONTRIBUTING.md) |
 | **noz-in** | `Go` `PromQL` `SigNoz` | Deterministic query-compatibility engine converting Grafana dashboards and Prometheus rules into SigNoz artifacts. | [GitHub](https://github.com/mansiverma897993/noz-in) |
 | **Forge AI** | `TypeScript` `Next.js 15` | AI engineering OS pairing Next.js 15, Fastify, and pgvector with autonomous human-in-the-loop agents and enterprise RBAC. | [GitHub](https://github.com/mansiverma897993/Forge-AI) |
-| **Robox** | `Rust` `Solana` `Anchor` | Rust-native static security auditor for Solana and Anchor programs. Parses AST with `syn`, verifies safety invariants, exports SARIF 2.1.0. | [GitHub](https://github.com/mansiverma897993/Robox) |
+| **Atlas** | `Rust` `Axum` `Redpanda` | Event-sourced, double-entry ledger and payments backend with CQRS and sagas. 122 tests pass with randomized property tests. | [GitHub](https://github.com/mansiverma897993/Atlas) · [Contribute](https://github.com/mansiverma897993/Atlas/blob/main/CONTRIBUTING.md) |
 | **Ring** | `Rust` `Tauri` `Ollama` | Open-source privacy-first AI terminal emulator with local LLM integration and zero telemetry. | [GitHub](https://github.com/mansiverma897993) |
 
 ---
 
 ## 🌐 Selected Open Source Contributions
 
-60+ pull requests merged into tier-1 open-source codebases and production systems:
+80+ merged pull requests across open-source projects.
 
+- **[NVIDIA/TensorRT#5009](https://github.com/NVIDIA/TensorRT/pull/5009)**. Preserved fixed NumPy integer input dimensions in Polygraphy.
+- **[NVIDIA/TensorRT#5007](https://github.com/NVIDIA/TensorRT/pull/5007)**. Clarified Polygraphy's warning for partial iteration coverage.
 - **[qualcomm/GenieX#1313](https://github.com/qualcomm/GenieX/pull/1313)**: `feat(qairt): enable HTP multicore for QAIRT bundles`
 - **[qualcomm/GenieX#1342](https://github.com/qualcomm/GenieX/pull/1342)**: `feat(qairt): native stop sequences in the geniex-qairt pipeline`
 - **[qualcomm/GenieX#1418](https://github.com/qualcomm/GenieX/pull/1418)**: `feat(sdk): re-introduce ModelScope hub for geniex pull`
@@ -97,6 +104,7 @@ I'm a Systems and Full-Stack Software Developer specializing in **Rust**, distri
 
 - **AWS Certified Solutions Architect – Associate** (Amazon Web Services)
 - **AWS Certified Cloud Practitioner** (Amazon Web Services)
+- **AWS Certified Machine Learning Engineer – Associate** (Amazon Web Services)
 - **Advanced Rust & Smart Contract Security** (Rektoff Cohort 5)
 - **Aspire Leadership Program** (Aspire Institute • Harvard University Affiliated)
 
@@ -112,10 +120,10 @@ I'm a Systems and Full-Stack Software Developer specializing in **Rust**, distri
 ## 📬 Contact & Connect
 
 - **Email**: [ogmansi897@gmail.com](mailto:ogmansi897@gmail.com)
-- **Portfolio**: [MAN$I VERMA](https://mansiverma897993.github.io/) / [Vercel](https://ebm-tech.vercel.app/)
+- **Portfolio**: [mansiverma.me](https://mansiverma.me/)
 - **GitHub**: [@mansiverma897993](https://github.com/mansiverma897993)
 - **LinkedIn**: [Mansi Verma](https://www.linkedin.com/in/mansi-verma-4794a4328)
 - **Twitter / X**: [@MansiVe61115132](https://x.com/MansiVe61115132)
 - **Discord**: [Join Discord](https://discord.gg/missmv897_66227)
 - **LeetCode**: [mansiverma897](https://leetcode.com/u/mansiverma897/)
-- **YouTube**: [Express By Mansi (EBM)](https://www.youtube.com/hashtag/expressbymansi)
+- **YouTube**: [Express By Mansi (EBM)](https://www.youtube.com/@expressbymansi)

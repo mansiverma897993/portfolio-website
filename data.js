@@ -15,15 +15,13 @@ const portfolioData = {
     location: "Ghaziabad / Delhi NCR, India",
     timezone: "Asia/Kolkata",
     status: "Building Finality Labs & Open Source Rust Systems",
-    bio1: "I'm a Systems and Full-Stack Software Developer specializing in Rust, distributed backends, and Solana on-chain engineering. Founder of EBM (Tech content creator • 1.16k+ subscribers), 2x Hackathon Winner. Official contributor to Qualcomm GenieX (16+ PRs merged), Juspay, Microsoft, Floci, BOA, rust-lang/libc, Bevy, and CyberChef with 60+ merged pull requests in production codebases.",
-    bio2: "",
     email: "ogmansi897@gmail.com",
-    resumeUrl: "https://drive.google.com/file/d/1CQHXZRh1yWA2Enri5Meutn20cpaJH83O/view?usp=sharing",
+    resumeUrl: "https://drive.google.com/file/d/1ZrsKLn34pM6PO7G3JRMQwKVONY6aYQYQ/view?usp=drive_link",
     socials: {
       github: "https://github.com/mansiverma897993",
       twitter: "https://x.com/MansiVe61115132",
       linkedin: "https://www.linkedin.com/in/mansi-verma-4794a4328",
-      youtube: "https://www.youtube.com/hashtag/expressbymansi",
+      youtube: "https://www.youtube.com/@expressbymansi",
       leetcode: "https://leetcode.com/u/mansiverma897/",
       discord: "https://discord.gg/missmv897_66227",
       ebm: "https://ebm-tech.vercel.app/"
@@ -31,24 +29,29 @@ const portfolioData = {
   },
 
   highlights: [
-    { 
-      title: "Official Contributor in Qualcomm GenieX (16+ high quality merged PRs), BOA, Juspay (TypeScript), Floci (Java)", 
-      tag: "Open Source",
-      url: "https://github.com/qualcomm/GenieX/pulls?q=is%3Apr+author%3Amansiverma897993" 
+    {
+      title: "Contributed to Qualcomm GenieX, NVIDIA TensorRT, Juspay NeuroLink, Microsoft PowerToys, and Rust projects",
+      tag: "Open source",
+      url: "#oss"
     },
-    { 
-      title: "Founder of EBM (Tech content creator • 1.16k+ subscribers) • 2x Hackathon Winner", 
-      tag: "EBM / Wins",
-      url: "https://ebm-tech.vercel.app/" 
+    {
+      title: "3× AWS Certified, with two Associate credentials",
+      tag: "Cloud",
+      url: "#achievements"
+    },
+    {
+      title: "2× hackathon winner",
+      tag: "Hackathons",
+      url: "#hackathons"
+    },
+    {
+      title: "Founder and tech content creator at EBM · 1.56K subscribers",
+      tag: "Creator",
+      url: "https://ebm-tech.vercel.app/"
     },
     { 
       title: "Solana Blockchain Lead at CoE AI Skill Lab KIET", 
       tag: "Leadership",
-      url: "https://github.com/mansiverma897993" 
-    },
-    { 
-      title: "Core Contributor (Qualcomm (Rust), Juspay, BOA, Bevy, Rust, Superteam DAO, Microsoft and many more...)", 
-      tag: "Systems / OSS",
       url: "https://github.com/mansiverma897993" 
     },
     { 
@@ -65,18 +68,13 @@ const portfolioData = {
       title: "Graduated Cohort 5 in Rektoff (Advanced Rust Security) & Cohort 3 in 100xdevs", 
       tag: "Rektoff & 100x",
       url: "https://drive.google.com/file/d/1fwDZIDoRx-Ha373JFG9ZcQui4SbkwA7V/view" 
-    },
-    { 
-      title: "AWS Certified Solutions Architect – Associate", 
-      tag: "AWS / Cloud",
-      url: "https://drive.google.com/file/d/1lAvHlNHsvUK9gph29lN48jCfNQ13sd_E/view" 
     }
   ],
 
   work: [
     {
       company: "Open Source Ecosystem",
-      role: "Core Contributor (Rust, Systems, AI Infrastructure)",
+      role: "Open Source Developer · Rust, systems, and AI infrastructure",
       period: "Present",
       location: "Remote / Global",
       description: "",
@@ -145,19 +143,38 @@ const portfolioData = {
 
   projects: [
     {
-      title: "Atlas",
-      badge: "Flagship",
-      stars: "Rust Core",
+      title: "Express By Mansi",
+      category: "Creator website",
+      preview: {
+        src: "assets/ebm-site-preview.jpg",
+        alt: "Express By Mansi homepage",
+        width: 1280,
+        height: 650
+      },
+      description: "The home for my YouTube channel and podcast, where I share explainers, build notes, and opportunities in AI, Rust, Web3, and open source.",
+      url: "https://ebm-tech.vercel.app/",
+      linkLabel: "Visit website",
+      youtubeUrl: "https://www.youtube.com/@expressbymansi",
+      tags: ["YouTube", "Podcast", "Tech explainers"]
+    },
+    {
+      title: "ReRu",
+      category: "Open-source data server",
+      preview: {
+        src: "assets/reru-banner.png",
+        alt: "ReRu terminal banner with a RESP2 command transcript",
+        width: 1112,
+        height: 312
+      },
       language: "Rust",
-      description: "An event-sourced, double-entry ledger and payments backend in Rust with CQRS and sagas over a Redpanda event backbone. 122 tests pass with randomized property tests.",
-      url: "https://github.com/mansiverma897993/Atlas",
-      liveUrl: "https://github.com/mansiverma897993/Atlas",
-      tags: ["Rust", "Axum", "Tokio", "Event Sourcing", "CQRS", "PostgreSQL", "Redpanda", "Kubernetes", "OpenTelemetry"]
+      description: "An experimental Redis-compatible cache and data server written in Rust. ReRu speaks RESP2 so existing Redis clients can use its supported commands, including streams, pub/sub, and key expiration.",
+      url: "https://github.com/mansiverma897993/ReRu",
+      contributeUrl: "https://github.com/mansiverma897993/ReRu/blob/main/CONTRIBUTING.md",
+      tags: ["Rust", "RESP2", "Persistence", "Replication"]
     },
     {
       title: "noz-in (promcast CLI)",
-      badge: "Observability",
-      stars: "Go CLI",
+      category: "Observability",
       language: "Go",
       description: "A deterministic query-compatibility and migration engine that converts Grafana dashboards and Prometheus rules into SigNoz artifacts in one command.",
       url: "https://github.com/mansiverma897993/noz-in",
@@ -166,8 +183,7 @@ const portfolioData = {
     },
     {
       title: "Forge AI",
-      badge: "Full Stack AI",
-      stars: "Monorepo",
+      category: "Developer tools",
       language: "TypeScript",
       description: "An AI engineering OS pairing Next.js 15, Fastify, and pgvector with autonomous human-in-the-loop agents and enterprise RBAC.",
       url: "https://github.com/mansiverma897993/Forge-AI",
@@ -175,14 +191,13 @@ const portfolioData = {
       tags: ["TypeScript", "Next.js 15", "Fastify", "Prisma", "pgvector", "BullMQ", "Autonomous Agents", "RBAC"]
     },
     {
-      title: "Robox",
-      badge: "Security Auditor",
-      stars: "Solana Rust",
+      title: "Atlas",
+      category: "Distributed ledger",
       language: "Rust",
-      description: "A Rust-native security auditor for Solana and Anchor programs. Parses AST with syn, verifies instruction safety, and exports SARIF 2.1.0.",
-      url: "https://github.com/mansiverma897993/Robox",
-      liveUrl: "https://github.com/mansiverma897993/Robox",
-      tags: ["Rust", "Solana", "Anchor", "syn AST", "SARIF 2.1.0", "Security Rules"]
+      description: "An event-sourced, double-entry ledger and payments backend in Rust. Atlas uses CQRS and Redpanda-backed sagas to coordinate transfers, with randomized tests that check money is conserved.",
+      url: "https://github.com/mansiverma897993/Atlas",
+      contributeUrl: "https://github.com/mansiverma897993/Atlas/blob/main/CONTRIBUTING.md",
+      tags: ["Rust", "Axum", "PostgreSQL", "Redpanda"]
     }
   ],
 
@@ -225,12 +240,23 @@ const portfolioData = {
   ],
 
   openSource: {
-    summary: "60+ merged pull requests across production open-source projects including Qualcomm GenieX, Microsoft PowerToys, Juspay, SuperteamDAO, rust-lang/libc, Bevy, BOA, Floci, and CyberChef.",
-    // The first six are intentionally curated for the initial view; the rest are
-    // verified merged PRs, grouped only after the highest-impact work.
+    // The first six are shown by default.
     prs: [
+      ["NVIDIA/TensorRT", 5009, "Polygraphy: preserve fixed NumPy integer input dimensions"],
       ["qualcomm/GenieX", 1313, "feat(qairt): enable HTP multicore for QAIRT bundles"],
+      ["NVIDIA/TensorRT", 5007, "Polygraphy: clarify the warning for partial iteration coverage"],
+      ["juspay/neurolink", 2132, "fix(streaming): keep active streams alive with idle timeouts"],
       ["microsoft/PowerToys", 48602, "Fix WebView2 launch issues under AppContainer ACLs"],
+      ["NVIDIA/TensorRT", 5011, "ONNX GraphSurgeon: preserve sparse graph input and output shapes", "Open"],
+      ["NVIDIA/TensorRT", 5010, "Polygraphy: fix equality for incomplete results", "Open"],
+      ["qualcomm/GenieX", 1715, "fix(cli): route AI Hub VLMs and report server errors"],
+      ["qualcomm/GenieX", 1673, "fix(sdk)!: preserve assistant reasoning in chat templates"],
+      ["qualcomm/GenieX", 1617, "fix(sdk): bound chipset reference lookup"],
+      ["qualcomm/GenieX", 1462, "fix: parse MiniCPM5 XML tool calls"],
+      ["juspay/neurolink", 2194, "fix(catalog): update Together AI serverless default"],
+      ["juspay/neurolink", 2130, "fix(model-pool): recover members after request-scoped failures"],
+      ["juspay/neurolink", 2083, "fix(proxy): account for cached and reasoning usage"],
+      ["juspay/neurolink", 2076, "fix(proxy): honor configured HTTP proxy for command egress"],
       ["juspay/neurolink", 1304, "fix(json): recover a partial object from truncated structured output"],
       ["SuperteamDAO/earn", 1427, "feat: add live Twitter/X stats under submission details panel in spon…"],
       ["rust-lang/libc", 5185, "FreeBSD: Add SOL_LOCAL"],
@@ -279,21 +305,17 @@ const portfolioData = {
       ["gchq/CyberChef", 2561, "feat: Add automated parameter validation framework"],
       ["UnplugAI/Unplug", 146, "test(security): move wall-clock scan-latency assertions off the PR gate"],
       ["UnplugAI/Unplug", 123, "fix(injection): don't flag ordinary non-English text as invisible_text"],
-      ["akash-mondal/benzo", 3, "fix(wallet): fallback to localAddress on Receive screen when BFF/network is offline"],
-      ["akash-mondal/benzo", 2, "feat(wallet): make benzo wallet local-first and remove handles"],
-      ["akash-mondal/benzo", 1, "fix(chain): implement local StellarRpcClient fallback to bypass stellar CLI dependency"],
       ["solana-foundation/templates", 321, "Add .gitignore to pinocchio template"],
       ["mansiverma897993/Open-Source-Guide", 1, "Add opensoursess static site and deployment config"],
-      ["mansiverma897993/Robox", 1, "Build Robox security auditor platform"],
       ["mansiverma897993/yolo-badge-test", 1, "Testing YOLO badge"],
       ["GEEK-ROOM-KIET/geekroom-kiet", 34, "Fix: Replace Robotics card with PR & Sponsorship card"],
       ["JiyaGupta-cs/fosscu-git", 39, "added mansiverma897 as user"]
-    ].map(([repo, number, title]) => ({
+    ].map(([repo, number, title, status = "Merged"]) => ({
       title: `${title} (#${number})`,
       repo,
       platform: "GitHub",
       url: `https://github.com/${repo}/pull/${number}`,
-      type: "merged"
+      status
     }))
   },
 
@@ -330,20 +352,22 @@ const portfolioData = {
 
   achievementsAndCerts: [
     {
-      title: "AWS Certified Solutions Architect - Associate",
+      title: "AWS Certified Cloud Practitioner",
       organization: "Amazon Web Services",
-      date: "Aug 2026",
-      description: "Designed scalable, secure, and cost-efficient cloud architecture with multi-VPC routing, automated failovers, and cloud-native resilience.",
-      badge: "AWS Certified",
+      description: "AWS cloud fundamentals, core services, security, and cloud pricing.",
+      url: "https://drive.google.com/file/d/1AsaEwdliUREmBDpYI_Tif-kZIAhuh6hD/view"
+    },
+    {
+      title: "AWS Certified Solutions Architect – Associate",
+      organization: "Amazon Web Services",
+      description: "Designing secure, resilient, high-performing, and cost-efficient AWS architectures.",
       url: "https://drive.google.com/file/d/1lAvHlNHsvUK9gph29lN48jCfNQ13sd_E/view"
     },
     {
-      title: "AWS Certified Cloud Practitioner",
+      title: "AWS Certified Machine Learning Engineer – Associate",
       organization: "Amazon Web Services",
-      date: "2026",
-      description: "Comprehensive validation of AWS core cloud services, identity management, zero-trust security compliance, and economics.",
-      badge: "AWS Verified",
-      url: "https://drive.google.com/file/d/1AsaEwdliUREmBDpYI_Tif-kZIAhuh6hD/view"
+      description: "Deploying and maintaining machine learning solutions and pipelines on AWS.",
+      url: "https://drive.google.com/file/d/1grL3A11Zlpqsf3RGh6SvNUfW0yOpyc1m/view?usp=sharing"
     },
     {
       title: "Advanced Rust & Security Certification",
