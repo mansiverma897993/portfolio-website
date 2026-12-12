@@ -10,7 +10,7 @@ const portfolioData = {
     name: "MAN$I VERMA",
     handle: "mansiverma897993",
     title: "Full Stack Software Developer & Rust Developer",
-    taglineQuote: "I love rust I write rust Rust is lust .",
+    taglineQuote: "I love rust I write rust Rust is must.",
     avatar: "mypic.png",
     location: "Ghaziabad / Delhi NCR, India",
     timezone: "Asia/Kolkata",

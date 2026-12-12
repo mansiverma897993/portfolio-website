@@ -1,7 +1,7 @@
 # MAN$I VERMA 🦀
 
 > **Full Stack Software Developer & Rust Developer**
-> *"I love rust I write rust Rust is lust ."*
+> *"I love rust I write rust Rust is must."*
 
 [![GitHub](https://img.shields.io/badge/GitHub-mansiverma897993-00F801?style=flat-square&logo=github&logoColor=black)](https://github.com/mansiverma897993)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mansi_Verma-0F460F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mansi-verma-4794a4328)
