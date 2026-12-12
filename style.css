@@ -135,7 +135,7 @@ kbd {
   text-transform: uppercase;
 }
 .hero-identity { grid-area: identity; }
-.author-name { font-size: 1.45rem; font-weight: 600; line-height: 1.2; }
+.author-name { font-size: 1.7rem; font-weight: 600; line-height: 1.2; }
 .crab-emoji { margin-left: 4px; font-size: 0.77em; }
 .headline { margin-top: 5px; color: var(--text); font-size: 0.94rem; }
 .tagline-rust { margin-top: 1px; color: var(--muted); font: italic 400 1.03rem/1.45 var(--font-display); }
@@ -329,8 +329,8 @@ kbd {
 .project-title { font: 400 1.8rem/1.06 var(--font-display); letter-spacing: -0.043em; }
 .project-card--feature .project-title { font-size: 2.4rem; }
 .project-desc { margin-block: 12px 16px; color: var(--text); }
-.project-tags, .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.tag-badge, .skill-chip {
+.project-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag-badge {
   max-width: 100%;
   padding: 4px 7px;
   border: 1px solid var(--line);
@@ -375,8 +375,16 @@ a.tag-badge:hover { color: var(--accent); border-color: var(--accent); }
 .work-role { display: block; color: var(--text); }
 .work-meta-right { display: flex; flex-shrink: 0; align-items: center; gap: 12px; }
 .work-indicator { min-width: 1ch; color: var(--accent); font: 500 1rem var(--font-mono); }
-details .work-indicator::before { content: "+"; }
-details[open] .work-indicator::before { content: "−"; }
+details .work-indicator::before {
+  display: block;
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+  content: "";
+}
+details[open] .work-indicator::before { transform: translateY(2px) rotate(225deg); }
 .work-body { padding: 16px 0 20px; border-bottom: 1px solid var(--line); color: var(--text); }
 .work-bullets { margin-top: 8px; padding-left: 20px; }
 .work-footer-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
@@ -390,7 +398,51 @@ details[open] .work-indicator::before { content: "−"; }
 .achievement-org, .hackathon-award { margin-bottom: 7px; color: var(--accent); font: 400 0.72rem/1.55 var(--font-mono); }
 .achievement-desc, .hackathon-desc, .education-row p { margin-top: 6px; color: var(--text); }
 .achievement-card .text-link { margin-top: auto; padding-top: 12px; }
-.skill-category h3 { margin-bottom: 10px; }
+.skill-category {
+  position: relative;
+  padding: 15px 16px;
+  background: linear-gradient(145deg, #211915, var(--surface) 60%);
+}
+.skill-category h3 { margin-bottom: 12px; padding-inline-start: 9px; border-inline-start: 2px solid var(--accent); }
+.skill-icons { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.skill-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--background);
+  color: var(--text);
+  transition: background 170ms ease, border-color 170ms ease;
+}
+.skill-icon:is(:hover, :focus-visible, [aria-pressed="true"]) {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.skill-icon svg { width: 18px; height: 18px; }
+.skill-tooltip {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: calc(100% + 4px);
+  inset-inline: 10px;
+  padding: 6px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 5px;
+  background: #29211d;
+  color: var(--ink);
+  font: 400 0.75rem/1.45 var(--font-mono);
+  text-align: center;
+  overflow-wrap: anywhere;
+  visibility: hidden;
+  pointer-events: none;
+}
+.skill-icon[aria-pressed="true"] .skill-tooltip { visibility: visible; }
+.skill-icon:focus-visible .skill-tooltip { z-index: 2; visibility: visible; }
+@media (hover: hover) {
+  .skill-icon:hover .skill-tooltip { z-index: 2; visibility: visible; }
+}
 .highlight-text { color: var(--ink); font-weight: 500; }
 a.highlight-text:hover { color: var(--accent); }
 .highlight-tag { flex-shrink: 0; text-align: right; }
@@ -471,7 +523,7 @@ a.highlight-text:hover { color: var(--accent); }
     gap: 26px 16px;
     padding-block: 37px 45px;
   }
-  .author-name { font-size: 1.22rem; }
+  .author-name { font-size: 1.4rem; }
   .headline { font-size: 0.8rem; line-height: 1.35; }
   .tagline-rust { margin-top: 5px; font-size: 0.9rem; }
   .hero-main h1 { font-size: clamp(1.9rem, 9.65vw, 3.75rem); }
@@ -494,7 +546,11 @@ a.highlight-text:hover { color: var(--accent); }
   .section-heading .section-title { margin-bottom: 0; }
   .project-card, .achievement-card, .hackathon-card { grid-column: 1 / -1; }
   .more-projects-list, .footer-grid { grid-template-columns: 1fr; }
-  .skill-category { grid-column: span 3; }
+  .skill-category { grid-column: span 3; padding: 12px; }
+  .skill-category h3 { font-size: 0.94rem; }
+  .skill-icons { gap: 5px; }
+  .skill-icon { width: 32px; height: 32px; }
+  .skill-icon svg { width: 16px; height: 16px; }
   .education-row { align-items: flex-start; flex-direction: column; }
   .work-meta-right { flex-shrink: 1; text-align: right; }
 }

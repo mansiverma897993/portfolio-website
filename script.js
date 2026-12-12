@@ -116,12 +116,33 @@ function renderCertifications(certifications) {
 }
 
 function renderSkills(categories) {
-  document.getElementById("skillsContainer").innerHTML = categories.map(category => `
+  const container = document.getElementById("skillsContainer");
+  container.innerHTML = categories.map(category => `
     <div class="skill-category">
       <h3>${escapeHtml(category.name)}</h3>
-      <div class="skill-tags">${renderTags(category.skills, "skill-chip")}</div>
+      <ul class="skill-icons">
+        ${category.skills.map(skill => `
+          <li>
+            <button class="skill-icon" type="button" aria-label="${escapeHtml(skill.name)}" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <use href="assets/skill-icons.svg#${escapeHtml(skill.icon)}"></use>
+              </svg>
+              <span class="skill-tooltip" aria-hidden="true">${escapeHtml(skill.name)}</span>
+            </button>
+          </li>
+        `).join("")}
+      </ul>
     </div>
   `).join("");
+
+  container.addEventListener("click", event => {
+    const selected = event.target.closest(".skill-icon");
+    if (!selected) return;
+
+    const previous = container.querySelector('.skill-icon[aria-pressed="true"]');
+    previous?.setAttribute("aria-pressed", "false");
+    if (previous !== selected) selected.setAttribute("aria-pressed", "true");
+  });
 }
 
 function renderHighlights(highlights) {
@@ -165,8 +186,8 @@ function setupSearch(data) {
     ...[...data.projects, ...data.moreProjects].map(project => ({
       label: `${project.title} (${project.language || project.category})`, category: "Project", href: project.url
     })),
-    ...data.skills.categories.flatMap(category => category.skills.map(label => ({
-      label, category: "Skill", href: "#skills"
+    ...data.skills.categories.flatMap(category => category.skills.map(skill => ({
+      label: skill.name, category: "Skill", href: "#skills"
     }))),
     ...data.achievementsAndCerts.map(cert => ({
       label: cert.title, category: "Certification", href: "#achievements"
@@ -269,8 +290,8 @@ function setupEmailCopy(email) {
   });
 }
 
-function renderTags(tags, className = "tag-badge") {
-  return tags.map(tag => `<span class="${className}">${escapeHtml(tag)}</span>`).join("");
+function renderTags(tags) {
+  return tags.map(tag => `<span class="tag-badge">${escapeHtml(tag)}</span>`).join("");
 }
 
 function externalLink(url, label, className) {

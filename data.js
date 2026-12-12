@@ -85,7 +85,7 @@ const portfolioData = {
     {
       company: "CoE AI Skill Lab KIET",
       role: "Solana Blockchain Lead",
-      period: "Feb 2026 - Present",
+      period: "Feb 2026 to Present",
       location: "Ghaziabad, India",
       description: "Leading Web3 and blockchain research initiatives, mentoring developers, and architecting on-chain programs on Solana.",
       bullets: [
@@ -116,27 +116,96 @@ const portfolioData = {
     categories: [
       {
         name: "Languages",
-        skills: ["Rust", "TypeScript", "JavaScript (ES6+)", "C/C++", "Python", "Go", "Java", "SQL"]
+        skills: [
+          { name: "Rust", icon: "rust" },
+          { name: "TypeScript", icon: "typescript" },
+          { name: "JavaScript (ES6+)", icon: "javascript" },
+          { name: "C/C++", icon: "cplusplus" },
+          { name: "Python", icon: "python" },
+          { name: "Go", icon: "go" },
+          { name: "Java", icon: "openjdk" },
+          { name: "SQL", icon: "database" }
+        ]
       },
       {
         name: "Systems & Low-Level",
-        skills: ["Systems Programming", "Concurrency (Tokio, async/await)", "Memory Safety", "WASM", "FFI", "Network Programming", "Multithreading", "Linux/WSL", "OS Internals"]
+        skills: [
+          { name: "Systems Programming", icon: "cpu" },
+          { name: "Concurrency (Tokio, async/await)", icon: "tokio" },
+          { name: "Memory Safety", icon: "shield-check" },
+          { name: "WASM", icon: "webassembly" },
+          { name: "FFI", icon: "arrow-left-right" },
+          { name: "Network Programming", icon: "network" },
+          { name: "Multithreading", icon: "workflow" },
+          { name: "Linux/WSL", icon: "linux" },
+          { name: "OS Internals", icon: "terminal" }
+        ]
       },
       {
         name: "Web3 & Blockchain",
-        skills: ["Solana", "Anchor", "Pinocchio", "SPL Tokens", "PDAs", "CPIs", "Wallet Adapter", "DeFi Protocols", "Metaplex", "MagicBlock Ephemeral Rollups", "web3.js", "Program Security & CU Optimization"]
+        skills: [
+          { name: "Solana", icon: "solana" },
+          { name: "Anchor", icon: "anchor" },
+          { name: "Pinocchio", icon: "pin" },
+          { name: "SPL Tokens", icon: "coins" },
+          { name: "PDAs", icon: "fingerprint" },
+          { name: "CPIs", icon: "arrow-up-right" },
+          { name: "Wallet Adapter", icon: "wallet" },
+          { name: "DeFi Protocols", icon: "chart-no-axes-combined" },
+          { name: "Metaplex", icon: "layers" },
+          { name: "MagicBlock Ephemeral Rollups", icon: "boxes" },
+          { name: "web3.js", icon: "web3dotjs" },
+          { name: "Program Security & CU Optimization", icon: "shield" }
+        ]
       },
       {
         name: "Backend & APIs",
-        skills: ["Node.js", "Express.js", "Fastify", "Axum", "RESTful APIs", "gRPC", "WebSockets", "JWT/OAuth Auth", "Prisma ORM", "Kafka/Redpanda", "BullMQ", "Microservices", "CQRS", "Event Sourcing"]
+        skills: [
+          { name: "Node.js", icon: "nodedotjs" },
+          { name: "Express.js", icon: "express" },
+          { name: "Fastify", icon: "fastify" },
+          { name: "Axum", icon: "route" },
+          { name: "RESTful APIs", icon: "plug" },
+          { name: "gRPC", icon: "cable" },
+          { name: "WebSockets", icon: "radio" },
+          { name: "JWT/OAuth Auth", icon: "key-round" },
+          { name: "Prisma ORM", icon: "prisma" },
+          { name: "Kafka/Redpanda", icon: "apachekafka" },
+          { name: "BullMQ", icon: "list-ordered" },
+          { name: "Microservices", icon: "server-cog" },
+          { name: "CQRS", icon: "split" },
+          { name: "Event Sourcing", icon: "history" }
+        ]
       },
       {
         name: "Frontend",
-        skills: ["React.js", "Next.js 15", "Tailwind CSS", "TanStack Query", "Shadcn UI", "Topcat", "Responsive Web Design"]
+        skills: [
+          { name: "React.js", icon: "react" },
+          { name: "Next.js 15", icon: "nextdotjs" },
+          { name: "Tailwind CSS", icon: "tailwindcss" },
+          { name: "TanStack Query", icon: "reactquery" },
+          { name: "Shadcn UI", icon: "shadcnui" },
+          { name: "Topcat", icon: "layout-template" },
+          { name: "Responsive Web Design", icon: "monitor-smartphone" }
+        ]
       },
       {
         name: "Databases & DevOps",
-        skills: ["PostgreSQL (pgvector)", "MongoDB", "Redis", "MySQL", "Docker", "Kubernetes", "GitHub Actions", "Prometheus/Grafana", "OpenTelemetry", "Cloudflare Workers", "Vercel", "Git", "Postman"]
+        skills: [
+          { name: "PostgreSQL (pgvector)", icon: "postgresql" },
+          { name: "MongoDB", icon: "mongodb" },
+          { name: "Redis", icon: "redis" },
+          { name: "MySQL", icon: "mysql" },
+          { name: "Docker", icon: "docker" },
+          { name: "Kubernetes", icon: "kubernetes" },
+          { name: "GitHub Actions", icon: "githubactions" },
+          { name: "Prometheus/Grafana", icon: "grafana" },
+          { name: "OpenTelemetry", icon: "opentelemetry" },
+          { name: "Cloudflare Workers", icon: "cloudflareworkers" },
+          { name: "Vercel", icon: "vercel" },
+          { name: "Git", icon: "git" },
+          { name: "Postman", icon: "postman" }
+        ]
       }
     ]
   },
@@ -358,13 +427,13 @@ const portfolioData = {
       url: "https://drive.google.com/file/d/1AsaEwdliUREmBDpYI_Tif-kZIAhuh6hD/view"
     },
     {
-      title: "AWS Certified Solutions Architect – Associate",
+      title: "AWS Certified Solutions Architect (Associate)",
       organization: "Amazon Web Services",
       description: "Designing secure, resilient, high-performing, and cost-efficient AWS architectures.",
       url: "https://drive.google.com/file/d/1lAvHlNHsvUK9gph29lN48jCfNQ13sd_E/view"
     },
     {
-      title: "AWS Certified Machine Learning Engineer – Associate",
+      title: "AWS Certified Machine Learning Engineer (Associate)",
       organization: "Amazon Web Services",
       description: "Deploying and maintaining machine learning solutions and pipelines on AWS.",
       url: "https://drive.google.com/file/d/1grL3A11Zlpqsf3RGh6SvNUfW0yOpyc1m/view?usp=sharing"
